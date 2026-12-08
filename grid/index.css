@@ -1,0 +1,25 @@
+body{
+    margin: 0%;
+    padding: 0px;
+}
+.container{
+    width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+
+}
+.box{
+    text-align: center;
+    padding: 20px;
+    overflow: hidden;
+    border-radius: 10px;
+    background-color: blue;
+
+}
+.box img{
+    object-fit: cover;
+    width: 100%;
+    
+}
