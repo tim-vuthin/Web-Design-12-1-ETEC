@@ -44,6 +44,12 @@ body{
         width: 100%;
         height: 170px;
     }
+     .hero{
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .feature{
+        grid-template-columns: repeat(1, 1fr);
+    }
 }
 @media screen and (min-width: 556px) and (max-width: 992px){
     .main{
@@ -51,11 +57,17 @@ body{
         padding: 20px;
     }
     .container{
-        grid-template-columns: repeat(3, 1fr);
+        grid-template-columns: repeat(2, 1fr);
     }
     .card-img img{
         width: 100%;
         height: 300px;
+    }
+     .hero{
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .feature{
+        grid-template-columns: repeat(2, 1fr);
     }
 }
 @media screen and (min-width: 993px){
@@ -68,6 +80,12 @@ body{
     .card-img img{
         width: 100%;
         height: 320px;
+    }
+    .hero{
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .feature{
+        grid-template-columns: repeat(4, 1fr);
     }
 }
 .card-body{
@@ -138,7 +156,7 @@ body{
 }
 .name{
     color: white;
-    font-size: 20px;
+    font-size: 17px;
     font-style: italic;
     font-weight: 800;
 }
@@ -158,4 +176,125 @@ body{
     left: 5px;
     box-shadow: 0px 0px 5px 0px white inset;
     background-color: black;
+}
+.hero{
+    display: grid;
+    background-color: black;
+    gap: 10px;
+    overflow: hidden;
+}
+.hero-content{
+    padding: 60px;
+    box-shadow: 9px 0px 0px 0px rgb(6, 5, 5);
+}
+.hero-img{
+    overflow: hidden;
+    padding: 0px;
+}
+.hero-box-img{
+    overflow: hidden;
+    height: 100%;
+   
+}
+.hero-box-img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.main-title{
+    font-size: 67px;
+    font-weight: 800;
+    color: white;
+    text-shadow: 2px 5px 10px gray;
+}
+.title-detail{
+    color: rgb(131, 128, 127);
+    font-size: 20px;
+}
+.hero-btn{
+    display: flex;
+    gap: 20px;
+}
+.explore-btn{
+    padding: 10px;
+    font-weight: 600;
+    font-size: 20px;
+    font-style: italic;
+    border-radius: 5px;
+    border: none;
+}
+.about-btn{
+    padding: 10px;
+    font-weight: 600;
+    font-size: 20px;
+    font-style: italic;
+    border-radius: 5px;
+    border: none;
+}
+.coffee-info .name{
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+.coffee-info .address{
+    color: white;
+    font-size: 20px;
+}
+.hero-info{
+    margin-top: 45px;
+}
+.coffee-info{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 5px;
+}
+.rating-info p{
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+.feature{
+    display: grid;
+    gap: 20px;
+    padding: 30px;
+    border: 3px double gray;
+    border-radius: 10px;
+    box-shadow: 2px 2px 20px 2px white;
+    background-color: rgba(243, 244, 245, 0.864);
+}
+.feature-banner{
+    margin-top: 10px;
+    margin-bottom: 20px;
+    width: 100%;
+    height: 550px;
+    position: relative;
+}
+.brand-genz{
+    position: absolute;
+    color: aliceblue;
+    font-weight: bolder;
+    font-style: italic;
+    text-decoration: underline;
+    top: 20px;
+    left: 50px;
+    font-size: 40px;
+}
+.feature-banner img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.feature-card{
+
+    box-shadow: 2px 2px 1cap 2px white;
+    border-radius: 10px;
+    padding: 20px;
+
+}
+.feature-title{
+    font-size: 25px;
+    font-style: italic;
+    font-weight: bolder;
+
 }
